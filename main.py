@@ -7,10 +7,10 @@ os.environ.setdefault("DJANGO_SETTINGS_MODULE", "SimpleWebsiteAPI.settings")
 django.setup()
 
 from fastapi import FastAPI
-from myapp.router import router  # ✅ Correct import
+from myapp.router import router  
 
 app = FastAPI()
-app.include_router(router)  # ✅ Include router
+app.include_router(router)  
 
 @app.get("/")
 def root():

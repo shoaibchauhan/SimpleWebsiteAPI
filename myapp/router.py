@@ -22,7 +22,7 @@ def signup(data: UserSignupSchema):
     user = User.objects.create(
         email=data.email,
         user_type=data.user_type,
-        password=data.password  # NOT hashed (per your request)
+        password=data.password  
     )
     return {"message": "Signup successful", "user_id": user.id}
 
