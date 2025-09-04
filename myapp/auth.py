@@ -7,7 +7,7 @@ from datetime import datetime, timedelta
 from myapp.models import User 
 
 
-SECRET_KEY = "your-secret-key"
+SECRET_KEY = "XYZsecretkey"
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60
 
